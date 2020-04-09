@@ -6,13 +6,13 @@ VUDA is based on the [Vulkan API](https://www.khronos.org/vulkan/). The function
 
 ## Table of Content
 
-##### [Change List](https://github.com/jgbit/vuda/wiki/Change-List.md)
+##### [Change List](https://github.com/jgbit/vuda/wiki/Change-List)
 
-##### [Setup and Compilation](https://github.com/jgbit/vuda/wiki/Setup-and-Compilation.md)
+##### [Setup and Compilation](https://github.com/jgbit/vuda/wiki/Setup-and-Compilation)
 
-##### [Deviations from CUDA](https://github.com/jgbit/vuda/wiki/Deviations-from-CUDA.md)
+##### [Deviations from CUDA](https://github.com/jgbit/vuda/wiki/Deviations-from-CUDA)
 
-##### [Implementation Details](https://github.com/jgbit/vuda/wiki/Implementation-Details.md)
+##### [Implementation Details](https://github.com/jgbit/vuda/wiki/Implementation-Details)
 
 
 

@@ -1,6 +1,3 @@
-# Implementation Details
-
-
 
 ### File structure
 

@@ -1,4 +1,3 @@
-# Deviations from CUDA
 
 There are a couple of deviation from the CUDA runtime specification.
 

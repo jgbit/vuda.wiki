@@ -13,9 +13,3 @@ VUDA is based on the [Vulkan API](https://www.khronos.org/vulkan/). The function
 ##### [Deviations from CUDA](https://github.com/jgbit/vuda/wiki/Deviations-from-CUDA)
 
 ##### [Implementation Details](https://github.com/jgbit/vuda/wiki/Implementation-Details)
-
-
-
-## License
-
-The VUDA source code is released under the MIT license, see LICENSE.md for the full text.

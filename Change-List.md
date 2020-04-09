@@ -1,16 +1,12 @@
 # Change List
 
+## 09/04/2020
 
-
-## xx/04/2020
-
-- Introduced a CUDA function wrapper (vudac.hpp), enabling porting of and comparison with CUDA code.
-- VUDA now looks for queue families dedicated to compute and transfer.
-- Device query sample.
 - VUDA [Wiki](https://github.com/jgbit/vuda/wiki/) introduced.
+- CUDA function wrapper (vuda_runtime.hpp), enabling porting of and comparison with CUDA.
+- VUDA now looks for queue families dedicated to compute and transfer.
 - Deleting a node in the binary search tree that holds device pointers is now a copy free operation.
-
-
+- Device query sample.
 
 ## Previous changes
 

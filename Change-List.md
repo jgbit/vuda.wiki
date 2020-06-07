@@ -1,3 +1,9 @@
+## 07/06/2020
+
+- Implemented proper fallback for internal memory types. Fixes mac OS allocation errors.
+- Defining `VUDA_STD_LAYER_ENABLED` on MacOS now enables `VK_LAYER_KHRONOS_validation` instead of `VK_LAYER_LUNARG_standard_validation`.
+- `cudaHostAlloc` with `cudaHostAllocWriteCombined` now correctly allocates memory with `HOST_VISIBLE` and `HOST_COHERENT`, while `cudaMallocHost`/`cudaHostAlloc` now correctly allocates `HOST_CACHED` memory (if it exists).
+- If a memory type with HOST_CACHED exists it is now used on systems where it is available even though it is not `HOST_VISIBLE`, i.e. flush and invalidate are now in place.
 
 ## 09/04/2020
 

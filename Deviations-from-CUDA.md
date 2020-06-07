@@ -21,7 +21,7 @@ There are two different ways of launching a kernel in VUDA:
   xxd -i kernel.spv kernel.spv.h
   ```
 
-  This will create an `unsigned char` array that can be passed to a VUDA launch call (see the embedded code sample).
+  This will create an `unsigned char` array that can be passed to a VUDA launch call (see the embedded code sample). Alternatively, [clspv](https://github.com/google/clspv) enables options for emitting the binary as a C initializer list creation for embedding of a kernel.
 
 ### Cache and shared memory configurations
 
@@ -30,6 +30,3 @@ There is no way to specify a preferred cache configuration by calling `cudaFuncS
 ### Device properties
 
 Some device properties are not available through `GetDeviceProperties` as they are vendor specific or simply does not have an appropriate counterpart in Vulkan.
-
-
-

@@ -41,6 +41,13 @@ VUDA does not have any notion of a (legacy) default stream. All streams are equi
 
 ### Memory heap allocations
 
-VUDA has a simple memory allocator which allocates in chunks of 256MB from each heap in use, unless a specific allocation has a larger requirement.
+VUDA has a simple memory allocator which allocates in chunks of 256MB from each heap in use, unless a specific allocation has a larger requirement. 
 
-(*todo*) Some devices have a special heap that are specially suited for host to device transfers.
+Below is a how the different memory allocations are mapped to specific Vulkan memory types.
+
+- `cudaMalloc` allocates from memory type with `DEVICE_LOCAL` (usually not `HOST_VISIBLE` unless dedicated GPU like Intel HD Graphics or AMD APU). *This type is guaranteed to exist by the Vulkan specifications.*
+- `cudaHostAlloc` with `cudaHostAllocWriteCombined` allocates `HOST_VISIBLE` and `HOST_COHERENT`. With this memory type CPU writes are write-combined and CPU reads are uncached. This type is also used internally for staging an upload to device. *This type is guaranteed to exist by the Vulkan specifications.*
+- `cudaHostAlloc` with `cudaHostAllocDefault` (or `cudaMallocHost`) allocates `HOST_VISIBLE` and `HOST_CACHED` (not necessarily `HOST_COHERENT`). If no such memory type exists it will fallback to `HOST_VISIBLE` and `HOST_COHERENT`. With this type of memory CPU reads and writes go through CPU cache hierarchy. This type is used internally for staging a download from device.
+- (*todo*) Some devices have special heaps that are specially suited for host to device transfers.
+
+Device memory heaps and types can be inspected in the [Vulkan hardware database](http://www.vulkan.gpuinfo.org/listdevices.php). 
